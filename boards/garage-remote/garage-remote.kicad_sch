@@ -1,0 +1,17 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "0f7c84d1-5e04-4342-9730-6e5e755c1d4a")
+	(paper "A3")
+	(title_block
+		(title "Garage Remote WiFi")
+		(rev "0.1")
+		(comment 1 "ESP32-C3 + HCS300 KeeLoq 433.92 MHz transmitter, 230 VAC powered")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/" (page "1"))
+	)
+	(embedded_fonts no)
+)
