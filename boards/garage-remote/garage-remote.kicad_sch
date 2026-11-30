@@ -5382,6 +5382,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 148.59) (xy 149.86 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d77c5e2-2327-4f18-a49e-59a8a7ca49a4")
+	)
+	(wire
+		(pts
 			(xy 182.88 68.58) (xy 198.12 68.58)
 		)
 		(stroke
@@ -5449,16 +5459,6 @@
 			(type default)
 		)
 		(uuid "68151ff7-c5a5-4886-9a95-71636a5e5d84")
-	)
-	(wire
-		(pts
-			(xy 114.3 124.46) (xy 147.32 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "690f8f1c-a7fa-40cc-97bf-29d684f1143c")
 	)
 	(wire
 		(pts
@@ -6219,6 +6219,16 @@
 			(type default)
 		)
 		(uuid "e99b775d-ff54-4cde-9980-998676da3eba")
+	)
+	(wire
+		(pts
+			(xy 116.84 148.59) (xy 139.7 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eba97692-87c5-44fa-b6ad-696431196515")
 	)
 	(wire
 		(pts
@@ -7145,7 +7155,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220uF 16V"
+		(property "Value" "220uF"
 			(at 155.194 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7196,6 +7206,12 @@
 			(do_not_autoplace yes)
 		)
 		(property "Fab PN" "C2887273"
+			(at 154.94 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Rating" "16V"
 			(at 154.94 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -10094,6 +10110,12 @@
 				)
 			)
 		)
+		(property "Rating" "275VAC X2, 10mm pitch"
+			(at 68.58 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
 		(pin "1"
 			(uuid "108a324b-208f-4355-8faa-5e303bcf2eb8")
 		)
@@ -10908,6 +10930,87 @@
 			(project "garage-remote"
 				(path "/0f7c84d1-5e04-4342-9730-6e5e755c1d4a"
 					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "garage-remote:R_Small_US")
+		(at 142.24 148.59 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b0c8040d-70c6-45dd-a81a-5e9c2929fcca")
+		(property "Reference" "R14"
+			(at 141.732 147.828 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47R"
+			(at 143.256 147.828 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 142.24 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 142.24 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c8430ddd-b636-4ddc-89c4-536279d8e7d5")
+		)
+		(pin "1"
+			(uuid "cbc368b8-709b-464f-9131-51489bdd1068")
+		)
+		(instances
+			(project "garage-remote"
+				(path "/0f7c84d1-5e04-4342-9730-6e5e755c1d4a"
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -11818,7 +11921,7 @@
 				)
 			)
 		)
-		(property "Value" "SAW 433.92MHz"
+		(property "Value" "433.92MHz"
 			(at 200.66 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
