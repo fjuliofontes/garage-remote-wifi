@@ -1858,7 +1858,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Easyeda2kicad:ASR433.92E-T"
+		(symbol "garage-remote:ASR433.92E-T"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1885,7 +1885,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:CRYSTAL-SMD_8P-L5.0-W5.0-P1.27-BR-SR433.92E-T"
+			(property "Footprint" "garage-remote:CRYSTAL-SMD_8P-L5.0-W5.0-P1.27-BR-SR433.92E-T"
 				(at 0 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -13848,7 +13848,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:FILTER-TH_4P-L17.0-W12.0-P7.00-D0.6-S8.00"
+		(property "Footprint" "garage-remote:FILTER-TH_4P-L17.0-W12.0-P7.00-D0.6-S8.00"
 			(at 106.68 59.944 0)
 			(hide yes)
 			(show_name no)
@@ -15707,7 +15707,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:FUSE-SMD_L6.1-W2.5"
+		(property "Footprint" "garage-remote:FUSE-SMD_L6.1-W2.5"
 			(at 45.72 52.578 90)
 			(hide yes)
 			(show_name no)
@@ -17611,7 +17611,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Easyeda2kicad:ASR433.92E-T")
+		(lib_id "garage-remote:ASR433.92E-T")
 		(at 198.12 142.24 0)
 		(unit 1)
 		(body_style 1)
@@ -17641,7 +17641,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:CRYSTAL-SMD_8P-L5.0-W5.0-P1.27-BR-SR433.92E-T"
+		(property "Footprint" "garage-remote:CRYSTAL-SMD_8P-L5.0-W5.0-P1.27-BR-SR433.92E-T"
 			(at 198.12 153.67 0)
 			(hide yes)
 			(show_name no)

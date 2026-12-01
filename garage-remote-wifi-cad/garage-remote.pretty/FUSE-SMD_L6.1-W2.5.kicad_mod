@@ -1,0 +1,163 @@
+(footprint "FUSE-SMD_L6.1-W2.5"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "d57ad54e-faf1-4377-9f50-7869691a61d1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "FUSE-SMD_L6.1-W2.5"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "c53847bb-60f2-4307-8f42-501fe9c331de")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3907830a-cc4e-40b8-a0c4-1478a74005f9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1e97d627-af38-4241-9aaf-adf5965f1a10")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa0e4f59-69f5-48ae-a146-7c1f66c541e2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.27 -1.25)
+		(end 1.27 -1.25)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "90595821-3f51-4640-9b2a-bff7890a44ba")
+	)
+	(fp_line
+		(start -1.27 1.25)
+		(end 1.27 1.25)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "396a14ea-c2ef-4f07-8a22-ea3f2cea9dbf")
+	)
+	(fp_arc
+		(start -1.02 0)
+		(mid -0.51 -0.51)
+		(end 0 0)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6a63a93c-67bd-486c-afd2-455ed024f255")
+	)
+	(fp_arc
+		(start 1.02 0)
+		(mid 0.51 0.51)
+		(end 0 0)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7e1a546e-017b-4f95-a6d7-af9196733702")
+	)
+	(fp_rect
+		(start -3.9 -1.8)
+		(end 3.9 1.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "8c86d8db-eb46-4e90-aada-30b395ecb7cb")
+	)
+	(fp_circle
+		(center -3.05 -1.26)
+		(end -3.02 -1.26)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "0f6279ae-c517-49dd-affe-e964c97e8092")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "7beb39ea-cdcb-4a85-99b7-aebc7137e05d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.5 0)
+		(size 2 2.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "280ba43b-426c-47db-9234-a49f1dfed78d")
+	)
+	(pad "2" smd rect
+		(at 2.5 0)
+		(size 2 2.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "362a162d-36cf-46a1-bcad-2ed7368803a2")
+	)
+	(model "${KIPRJMOD}/garage-remote.3dshapes/FUSE-SMD_L6.1-W2.5-H2.5.wrl"
+		(offset
+			(xyz 0 -0 -0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
