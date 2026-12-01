@@ -18,5 +18,6 @@
 	(lib (name "TestPoint")(type "KiCad")(uri "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/TestPoint.pretty")(options "")(descr "KiCad stock library"))
 	(lib (name "Varistor")(type "KiCad")(uri "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Varistor.pretty")(options "")(descr "KiCad stock library"))
 	(lib (name "Connector_Wire")(type "KiCad")(uri "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Connector_Wire.pretty")(options "")(descr "KiCad stock library"))
+	(lib (name "Symbol")(type "KiCad")(uri "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Symbol.pretty")(options "")(descr "KiCad stock library"))
 	(lib (name "easyeda2kicad")(type "KiCad")(uri "${EASYEDA2KICAD}/easyeda2kicad.pretty")(options "")(descr "Parts downloaded with easyeda2kicad"))
 )
