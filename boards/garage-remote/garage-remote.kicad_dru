@@ -1,0 +1,22 @@
+(version 2)
+
+(rule "mains_to_selv_reinforced"
+	# 230 VAC mains to SELV (everything not in a Mains_* net class). IEC 62368-1 / 60335-1 reinforced insulation, 250 Vrms, OVC II, pollution degree 2, FR4 material group IIIb: minimum 3.0 mm clearance / 5.0 mm creepage. 6.0 mm used for margin.
+	(condition "A.NetClass == 'Mains_*' && B.NetClass != 'Mains_*'")
+	(constraint clearance (min 6mm))
+	(constraint creepage (min 6mm))
+)
+
+(rule "mains_line_to_neutral"
+	# Line to neutral, functional insulation at 250 Vrms, pollution degree 2: 1.5 mm clearance / 2.5 mm creepage minimum.
+	(condition "A.NetClass == 'Mains_Line*' && B.NetClass == 'Mains_Neutral'")
+	(constraint clearance (min 2mm))
+	(constraint creepage (min 2.5mm))
+)
+
+(rule "mains_across_fuse"
+	# Unfused line to fused line (across F1): must hold mains voltage when the fuse opens.
+	(condition "A.NetClass == 'Mains_Line_In' && B.NetClass == 'Mains_Line'")
+	(constraint clearance (min 2mm))
+	(constraint creepage (min 2.5mm))
+)
