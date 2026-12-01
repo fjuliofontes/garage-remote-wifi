@@ -6,6 +6,12 @@ An ESP32-C3 "presses the buttons" of the HCS301 KeeLoq encoder taken from your e
 
 > **Status: revision 0.1, not yet manufactured or tested.** The schematic and layout are complete, but no board has been built. Treat everything here as unverified until this notice is removed.
 
+<p align="center">
+  <img src="img/back.jpg" alt="3D render of the top of the board: ESP32-C3 module, HCS301, 433.92 MHz transmitter and SMA connector" width="45%">
+  <img src="img/front.jpg" alt="3D render of the bottom of the board: HLK-5M05 power module, common-mode choke, varistor and X2 capacitor" width="45%">
+</p>
+<p align="center"><em>Top: ESP32-C3, HCS301 and transmitter. Bottom: mains input and power module.</em></p>
+
 ## Why reuse the HCS301?
 
 KeeLoq remotes send a different code on every press, generated from a secret key stored inside the encoder chip. That key cannot be read out, so the remote cannot simply be copied.
@@ -58,7 +64,7 @@ Transmitting on 433.92 MHz is licence-exempt in most of Europe within power and 
 
 ## Building one
 
-1. Open [garage-remote-wifi-cad/garage-remote.kicad_pro](garage-remote-wifi-cad/garage-remote.kicad_pro) in **KiCad 10** and export Gerbers, drill files and a BOM. Manufacturer part numbers are in each symbol's `MPN` field.
+1. Order the board with the files in [garage-remote-wifi-cad/production/](garage-remote-wifi-cad/production/): `garage-remote.zip` holds the Gerbers and drill files, and `bom.csv` and `positions.csv` are in JLCPCB assembly format with LCSC part numbers. To change the design, open [garage-remote.kicad_pro](garage-remote-wifi-cad/garage-remote.kicad_pro) in **KiCad 10**.
 2. Have the board assembled, or assemble it yourself, **without U3**.
 3. Desolder the HCS301 from your working remote and solder it at U3.
 4. With mains disconnected, flash the ESP32-C3 through the TC2030 port.
@@ -70,6 +76,7 @@ Solder jumper JP1 (`PROG`) is open by default. Leave it open: it isolates the HC
 ## Repository layout
 
 ```
+img/                           Board renders
 garage-remote-wifi-cad/
 ├── garage-remote.kicad_pro    KiCad project
 ├── garage-remote.kicad_sch    Schematic
@@ -78,6 +85,7 @@ garage-remote-wifi-cad/
 ├── garage-remote.kicad_sym    Project symbol library
 ├── garage-remote.pretty/      Project footprint library (parts not in the KiCad stock libraries)
 ├── garage-remote.3dshapes/    3D models for those parts and the antenna
+├── production/                Gerbers, BOM and placement files for ordering
 └── sym-lib-table, fp-lib-table
 ```
 
@@ -89,7 +97,6 @@ The project is self-contained: every symbol, footprint and 3D model that is not 
 - [ ] Replace Q1 (MMBTH10 is obsolete) with an active part
 - [ ] Firmware for the ESP32-C3
 - [ ] Plug-in enclosure that sits directly on the outlet
-- [ ] Manufacturing outputs (Gerbers, BOM, placement files)
 
 ## Contributing
 
