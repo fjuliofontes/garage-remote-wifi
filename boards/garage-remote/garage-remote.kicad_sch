@@ -7,7 +7,7 @@
 	(title_block
 		(title "Garage Remote WiFi")
 		(rev "0.1")
-		(comment 1 "ESP32-C3 + HCS300 KeeLoq 433.92 MHz transmitter, 230 VAC powered")
+		(comment 1 "ESP32-C3 + HCS301 KeeLoq 433.92 MHz transmitter, 230 VAC powered")
 	)
 	(lib_symbols
 		(symbol "+3V3_1"
@@ -10302,6 +10302,212 @@
 			(embedded_fonts no)
 		)
 	)
+	(no_connect
+		(at 114.3 124.46)
+		(uuid "77e9ec20-03e6-4f75-90ac-a7d8a455a890")
+	)
+	(rectangle
+		(start 24 36)
+		(end 228 78)
+		(stroke
+			(width 0.25)
+			(type dash)
+			(color 200 0 120 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9e94328f-d5f9-48cc-822e-0357b7c91e92")
+	)
+	(text "MAINS INPUT AND SUPPLY  (230 VAC -> 5 V -> 3.3 V)"
+		(exclude_from_sim no)
+		(at 26 41 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 200 0 120 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "932c65f0-5b93-4fc4-856a-67e3f162d2f1")
+	)
+	(text "DANGER: 230 VAC on everything left of PS1. PS1 is the isolation barrier."
+		(exclude_from_sim no)
+		(at 26 76.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 0 120 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "922fff2e-4144-490f-ba61-3c79e3c042a2")
+	)
+	(text "+5V / +3V3 side is isolated (3 kV)."
+		(exclude_from_sim no)
+		(at 150 76.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c75fcaf-72d1-4ba9-95d7-d11b0923f3e0")
+	)
+	(rectangle
+		(start 46 84)
+		(end 134 158)
+		(stroke
+			(width 0.25)
+			(type dash)
+			(color 0 100 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6dc876bc-9c9c-4617-9d24-ffea6d9f1bf0")
+	)
+	(text "ESP32-C3 WiFi MODULE"
+		(exclude_from_sim no)
+		(at 48 89 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 0 100 160 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c2610366-98f1-496c-9976-d0c6c8099296")
+	)
+	(text "Straps: IO2, IO8 high; IO9 high = run, low at reset = download"
+		(exclude_from_sim no)
+		(at 48 156.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "def803b2-32e0-4d8a-a1c3-ed91afd05a73")
+	)
+	(rectangle
+		(start 136 100)
+		(end 268 158)
+		(stroke
+			(width 0.25)
+			(type dash)
+			(color 110 60 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d9801ce9-6966-46f0-9dad-6470cfa69822")
+	)
+	(text "HCS301 KEELOQ ENCODER + 433.92 MHz TRANSMITTER"
+		(exclude_from_sim no)
+		(at 138 105 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 110 60 200 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc808580-cdc3-4407-8b62-2f0e9c86ffc1")
+	)
+	(text "U3: HCS301 from the original remote, hand-soldered\nIO4/IO5/IO6 = buttons S0/S1/S2 (VIH = 0.4 x VDD = 2 V)\nJP1 open: ESP32 cannot drive PWM, stored key is safe"
+		(exclude_from_sim no)
+		(at 138 156.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9e3cf303-240b-43d9-a3c5-77d91d66c758")
+	)
+	(text "RF values are starting points:\ntune L2 / C13 to 433.92 MHz,\ncheck power and harmonics at J3."
+		(exclude_from_sim no)
+		(at 224 148.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "6975034d-d852-4d3b-8bda-2f0a851f0e5a")
+	)
+	(rectangle
+		(start 24 160)
+		(end 76 176)
+		(stroke
+			(width 0.25)
+			(type dash)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0183ae09-47fd-4bfb-91ec-16854d0c2a69")
+	)
+	(text "MOUNTING HOLES"
+		(exclude_from_sim no)
+		(at 26 164 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+				(color 110 110 110 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1800ea4-4200-4020-92e0-0cea27906ca5")
+	)
+	(rectangle
+		(start 78 160)
+		(end 176 198)
+		(stroke
+			(width 0.25)
+			(type dash)
+			(color 0 130 90 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d5130c66-afd1-4b32-a64e-74147c1147ce")
+	)
+	(text "PROGRAMMING PORT  (TC2030, UART + auto-reset)"
+		(exclude_from_sim no)
+		(at 112 164 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+				(color 0 130 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "db032e49-b6de-4610-b12a-ae33df8a961c")
+	)
+	(text "D5: the adapter can power the board for flashing (mains unplugged)"
+		(exclude_from_sim no)
+		(at 100 196.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "83548a7e-f943-4a56-984d-85e1ca1a123a")
+	)
 	(junction
 		(at 58.42 71.12)
 		(diameter 0)
@@ -10628,6 +10834,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 120 0 1)
 		)
 		(uuid "0a0d2b6e-0c63-42d8-81f5-a93f9cf74c36")
 	)
@@ -10680,6 +10887,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 140 140 1)
 		)
 		(uuid "12daf9ea-f1b1-4195-88da-63f6ca81ca71")
 	)
@@ -10690,6 +10898,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 120 0 1)
 		)
 		(uuid "1488f182-a38c-45fd-a1fa-c233ea3aa16b")
 	)
@@ -10732,6 +10941,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 190 0 190 1)
 		)
 		(uuid "16972b0b-aaa4-4bef-b4b2-d74e999ada1a")
 	)
@@ -10742,6 +10952,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "19c26249-624b-411d-ad94-3cf57cdec10f")
 	)
@@ -10762,6 +10973,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 120 0 1)
 		)
 		(uuid "1b06fa2a-223e-4d66-a990-264480de44b6")
 	)
@@ -10794,6 +11006,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "2039fcf2-1428-4375-802b-a04a97729d51")
 	)
@@ -10804,6 +11017,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 140 140 1)
 		)
 		(uuid "22060fc7-783a-4201-89d3-f6bf427109f5")
 	)
@@ -10814,6 +11028,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "22130fbc-dc57-46c4-9e07-7e6436a08f05")
 	)
@@ -10856,6 +11071,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "260060b2-4fbe-48ec-a515-bf3d983088cf")
 	)
@@ -10908,6 +11124,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 120 120 0 1)
 		)
 		(uuid "2ed0e0ab-66a4-4a72-a94e-20cd0f9159ac")
 	)
@@ -10918,6 +11135,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 120 0 1)
 		)
 		(uuid "3030902b-0930-483f-b3d5-29478cca60b6")
 	)
@@ -10950,6 +11168,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 190 0 190 1)
 		)
 		(uuid "377c2aea-d3f9-4c0c-9aab-cd99ebbd0422")
 	)
@@ -10992,6 +11211,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 120 0 1)
 		)
 		(uuid "4105a48b-05a3-416e-bd86-3af59d45577b")
 	)
@@ -11002,6 +11222,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "42a4e7e0-d615-43d4-8c81-5baf92d08bdb")
 	)
@@ -11076,6 +11297,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 220 0 0 1)
 		)
 		(uuid "4d37abc5-68fe-414d-8840-f4f04b333993")
 	)
@@ -11128,6 +11350,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 190 0 190 1)
 		)
 		(uuid "567e6db9-94bf-44bc-839c-2eaa4e0afa6d")
 	)
@@ -11149,6 +11372,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 120 0 1)
 		)
 		(uuid "58e8797b-1d0f-4015-96f4-7a2e23281102")
 	)
@@ -11170,6 +11394,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 120 120 0 1)
 		)
 		(uuid "5bef5c8b-12e0-4680-a3fe-18ad5128bf1f")
 	)
@@ -11180,6 +11405,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 190 0 190 1)
 		)
 		(uuid "5d004b2f-acbd-4bc2-aece-1ad504556c2e")
 	)
@@ -11211,6 +11437,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 120 0 1)
 		)
 		(uuid "5f4b2d57-7d9a-46e4-b40c-c71ce47a75c3")
 	)
@@ -11241,6 +11468,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "6280f466-dc97-482f-a712-6b7966250365")
 	)
@@ -11262,6 +11490,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "65827970-5939-42dc-95c2-4680e2c4322e")
 	)
@@ -11313,6 +11542,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "72bdc8b6-8c5a-4107-8b56-64c3e272b962")
 	)
@@ -11354,6 +11584,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 190 0 190 1)
 		)
 		(uuid "79c0afa3-215c-493d-b565-2a59123594a0")
 	)
@@ -11397,6 +11628,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 90 200 1)
 		)
 		(uuid "7eac6abf-3837-49aa-a589-97c3760836b5")
 	)
@@ -11407,6 +11639,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 90 200 1)
 		)
 		(uuid "7ef49714-c58b-4338-afac-d6458bd4e4a0")
 	)
@@ -11417,6 +11650,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "7f0b9715-e92f-48c5-a3e7-fef0175051aa")
 	)
@@ -11509,6 +11743,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "8d730ae2-8c58-412a-86df-7637e6b627b7")
 	)
@@ -11519,6 +11754,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "8e4589e8-3588-4fb0-b37f-f65621821190")
 	)
@@ -11540,6 +11776,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "9155e765-7b2b-4672-87ef-a4888a3806bf")
 	)
@@ -11550,6 +11787,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 120 120 0 1)
 		)
 		(uuid "91634866-39a7-4583-be04-ca07e8fbfd84")
 	)
@@ -11560,6 +11798,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "92f50928-35b8-4d26-a604-4ed292d1a5f3")
 	)
@@ -11580,6 +11819,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 140 140 1)
 		)
 		(uuid "95c5b3fa-f46c-427a-ab79-e72b166fcd05")
 	)
@@ -11590,6 +11830,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 120 120 0 1)
 		)
 		(uuid "974ebb28-82cc-46cf-a2ad-db4b4b92c578")
 	)
@@ -11632,6 +11873,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 120 120 0 1)
 		)
 		(uuid "a113dd07-e480-4504-a757-600c5b63c0a6")
 	)
@@ -11642,6 +11884,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "a2e92cae-e7ee-45dd-ba37-b53a943b839a")
 	)
@@ -11695,6 +11938,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 120 0 1)
 		)
 		(uuid "a9438491-1ad6-43b4-96fa-8212d3016f6c")
 	)
@@ -11705,6 +11949,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 120 120 0 1)
 		)
 		(uuid "aa1216ea-6a3e-4212-acb4-36066f81f3c7")
 	)
@@ -11715,6 +11960,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 120 0 1)
 		)
 		(uuid "aa8ba85f-8662-42b1-87d5-0f5b48f87b5e")
 	)
@@ -11789,6 +12035,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "b5903126-2b07-4bdf-84f0-a129378a05b3")
 	)
@@ -11810,6 +12057,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 120 120 0 1)
 		)
 		(uuid "b735dd76-1d5b-4b21-91e1-bcd8e8d474ad")
 	)
@@ -11831,6 +12079,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 90 200 1)
 		)
 		(uuid "b7cd15e1-05e9-4e5c-9b9b-0d02a4975972")
 	)
@@ -11871,6 +12120,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 120 0 1)
 		)
 		(uuid "bb8fe077-106e-463a-aae9-e9d52bd1162a")
 	)
@@ -11955,6 +12205,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 120 0 1)
 		)
 		(uuid "c78736d2-1d08-4e7e-abc7-b9474adc4b97")
 	)
@@ -11985,6 +12236,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 190 0 190 1)
 		)
 		(uuid "c9db2467-ae04-4c43-9655-61ca59642bb7")
 	)
@@ -12028,6 +12280,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "d028eacc-6b78-4b5e-9571-84d06bfbadae")
 	)
@@ -12070,6 +12323,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "d5c36a35-b9ce-4ff6-87af-4794cacbe51f")
 	)
@@ -12091,6 +12345,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 140 140 1)
 		)
 		(uuid "dbb77f56-0479-4b5c-b8d5-f14034a9c1ad")
 	)
@@ -12123,6 +12378,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "e35fd3fd-d45d-45d6-8d88-c3bdaee47308")
 	)
@@ -12143,6 +12399,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 190 0 190 1)
 		)
 		(uuid "e618e608-9849-4578-a0cd-e7cc50b207cd")
 	)
@@ -12163,6 +12420,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 230 120 0 1)
 		)
 		(uuid "ecc48a0c-5e9e-4367-a84a-3c283fc0f0b7")
 	)
@@ -12173,6 +12431,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 120 120 0 1)
 		)
 		(uuid "ecf4fa41-2eac-4426-9c83-57dcf2fe5c05")
 	)
@@ -12183,6 +12442,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 190 0 190 1)
 		)
 		(uuid "ed135262-a3a1-4e9a-81e8-4a18a21330e5")
 	)
@@ -12225,6 +12485,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
 		(uuid "f4a276b0-694d-4f9e-a852-7179966270d3")
 	)
@@ -12235,6 +12496,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 190 0 190 1)
 		)
 		(uuid "f5d65019-2898-46b9-af23-6f0a2be38d62")
 	)
@@ -12292,42 +12554,42 @@
 		(uuid "fd6503f9-8735-4d3d-8909-98321598d1be")
 	)
 	(label "TXD"
-		(at 101.6 182.88 180)
+		(at 101.6 182.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "39b380d1-3d55-4518-bbcd-86bcde55298f")
 	)
 	(label "RTS"
-		(at 154.94 190.5 180)
+		(at 154.94 190.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "452d752e-06f9-44fd-b8a5-81efb750fc02")
 	)
 	(label "TXD"
-		(at 119.38 111.76 180)
+		(at 119.38 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "5ec8787a-c1f1-4c50-ae7a-a3ae32f51848")
 	)
 	(label "RXD"
-		(at 101.6 180.34 180)
+		(at 101.6 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "7c96c60d-1108-4871-9eed-626b25a334fe")
 	)
@@ -12342,62 +12604,62 @@
 		(uuid "94b1cb5c-0947-4e7c-8625-896d184b8953")
 	)
 	(label "DTR"
-		(at 129.54 180.34 180)
+		(at 129.54 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "a00a5505-a515-4915-911e-24e177861359")
 	)
 	(label "EN"
-		(at 154.94 177.8 180)
+		(at 154.94 177.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "a44eeb73-182c-4d34-b26b-8e834fee054d")
 	)
 	(label "BOOT"
-		(at 129.54 167.64 180)
+		(at 129.54 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "c0ba59ce-639f-4c58-bc00-188e24992852")
 	)
 	(label "RTS"
-		(at 101.6 175.26 180)
+		(at 101.6 175.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "d1cb5ed5-4f10-4f45-ba1a-c4f0dbf8aa76")
 	)
 	(label "DTR"
-		(at 101.6 185.42 180)
+		(at 101.6 185.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "de75d280-c577-48fa-8cbc-f8014d0ff631")
 	)
 	(label "RXD"
-		(at 119.38 114.3 180)
+		(at 119.38 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "e3975b03-0a56-4517-9019-bdae2a50b8f9")
 	)
@@ -12423,25 +12685,23 @@
 		(dnp no)
 		(uuid "00475ab7-5d04-494b-b790-3463a507cf02")
 		(property "Reference" "D5"
-			(at 100.33 169.672 0)
+			(at 99.06 165.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "B5819W"
-			(at 106.172 165.608 0)
+			(at 99.06 169.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
@@ -12770,7 +13030,7 @@
 		(dnp no)
 		(uuid "0e604816-a497-4a5d-94a6-1ec2d79cbef0")
 		(property "Reference" "TP1"
-			(at 185.42 120.142 0)
+			(at 188.8 123.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12780,7 +13040,7 @@
 			)
 		)
 		(property "Value" "PWM"
-			(at 185.42 121.92 0)
+			(at 188.8 125.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13025,25 +13285,23 @@
 		(dnp no)
 		(uuid "1af17c72-fbf6-4230-8400-b02439d04055")
 		(property "Reference" "R16"
-			(at 139.192 184.658 0)
+			(at 139.7 183.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "10kR"
-			(at 140.716 184.658 0)
+			(at 139.7 187.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -13119,25 +13377,23 @@
 		(dnp no)
 		(uuid "206593bf-2295-4662-95fe-f01ce5cf85db")
 		(property "Reference" "R10"
-			(at 121.412 133.858 0)
+			(at 119.4 136.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "4.7kR"
-			(at 122.936 133.858 0)
+			(at 124.6 136.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -13213,25 +13469,23 @@
 		(dnp no)
 		(uuid "224ee04b-4ea1-40f9-9375-bb92b2d42a69")
 		(property "Reference" "C14"
-			(at 203.454 115.062 0)
+			(at 205.7 117.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100pF"
-			(at 203.454 118.872 0)
+			(at 200.6 117.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -13598,7 +13852,7 @@
 		(dnp no)
 		(uuid "280f03a6-4d7e-42a5-ad63-e15e54dad485")
 		(property "Reference" "Y1"
-			(at 195.58 137.16 0)
+			(at 195.2 137.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13608,7 +13862,7 @@
 			)
 		)
 		(property "Value" "433.92MHz"
-			(at 200.66 137.16 0)
+			(at 191.3 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13791,25 +14045,23 @@
 		(dnp no)
 		(uuid "35627d75-2701-4b27-a240-ebf36b0d7783")
 		(property "Reference" "C18"
-			(at 246.634 130.302 0)
+			(at 248.8 131 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "5.6pF"
-			(at 246.634 134.112 0)
+			(at 249.9 133.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -14112,25 +14364,23 @@
 		(dnp no)
 		(uuid "3dabd446-4724-4586-90cb-0e8cff1d5794")
 		(property "Reference" "C17"
-			(at 231.394 130.302 0)
+			(at 233.6 131 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "5.6pF"
-			(at 231.394 134.112 0)
+			(at 234.7 133.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -14206,25 +14456,23 @@
 		(dnp no)
 		(uuid "468265cf-96d1-47ff-99b0-c48ad5ebe4e2")
 		(property "Reference" "R12"
-			(at 209.042 144.272 0)
+			(at 211.3 143.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100R"
-			(at 209.042 145.796 0)
+			(at 211.7 146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -14483,7 +14731,7 @@
 		(dnp no)
 		(uuid "4efc3780-348a-4e01-ad8e-e6fdb4b6721d")
 		(property "Reference" "J3"
-			(at 256.794 123.952 0)
+			(at 256.54 122 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14493,7 +14741,7 @@
 			)
 		)
 		(property "Value" "SMA"
-			(at 259.461 127 90)
+			(at 262.3 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14645,31 +14893,29 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "51528d90-0811-4905-a739-d486172156e8")
 		(property "Reference" "U3"
-			(at 167.64 121.92 0)
+			(at 169.6 123.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "HCS301"
-			(at 167.64 135.89 0)
+			(at 171.6 136.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
@@ -14833,28 +15079,26 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "5413b4cf-a792-4bfd-9171-15dbdd86657a")
 		(property "Reference" "C13"
-			(at 216.154 117.602 0)
+			(at 218.6 118.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "tune"
-			(at 216.154 121.412 0)
+			(at 219.2 120.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -14997,25 +15241,23 @@
 		(dnp no)
 		(uuid "5c4e3424-da69-4a03-adf1-c469577bfa1d")
 		(property "Reference" "C11"
-			(at 216.154 130.302 0)
+			(at 218.4 131 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "2.2pF"
-			(at 216.154 134.112 0)
+			(at 219.4 133.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -15091,25 +15333,23 @@
 		(dnp no)
 		(uuid "5dc82bae-50be-47ae-adad-84897273d46d")
 		(property "Reference" "R15"
-			(at 113.792 174.498 0)
+			(at 114.3 173.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "10kR"
-			(at 115.316 174.498 0)
+			(at 114.3 177.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -15286,25 +15526,23 @@
 		(dnp no)
 		(uuid "672b7e1c-253e-4324-8221-4b384fc31ead")
 		(property "Reference" "D3"
-			(at 177.165 120.65 0)
+			(at 183.1 118.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "TX"
-			(at 182.88 123.825 0)
+			(at 183.1 120.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
@@ -15390,7 +15628,7 @@
 		(dnp no)
 		(uuid "6a02a685-3dfd-4958-b4ff-1ef8a72f35b3")
 		(property "Reference" "J2"
-			(at 87.63 171.45 0)
+			(at 88 171.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15400,7 +15638,7 @@
 			)
 		)
 		(property "Value" "TC2030"
-			(at 95.25 189.23 0)
+			(at 97.3 189.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15761,25 +15999,23 @@
 		(dnp no)
 		(uuid "74d41bbf-2862-49d3-ac4c-742b840dcf72")
 		(property "Reference" "L2"
-			(at 209.042 118.364 0)
+			(at 211 118.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "27nH"
-			(at 209.042 120.396 0)
+			(at 211.6 120.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
@@ -16306,7 +16542,7 @@
 		(dnp no)
 		(uuid "817eca7d-0d07-4127-9a9e-02d6af9ab1e1")
 		(property "Reference" "D4"
-			(at 86.36 172.72 0)
+			(at 80.9 170.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16316,7 +16552,7 @@
 			)
 		)
 		(property "Value" "ESD9L5.0"
-			(at 81.28 172.72 0)
+			(at 80.7 176.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16510,25 +16746,23 @@
 		(dnp no)
 		(uuid "85987f60-2510-436a-bc12-45c383f2cdf9")
 		(property "Reference" "Q1"
-			(at 210.82 130.175 0)
+			(at 202 128.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "MMBTH10"
-			(at 210.82 132.08 0)
+			(at 203.3 126.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
@@ -16632,25 +16866,23 @@
 		(dnp no)
 		(uuid "8c75cdae-7cb9-402e-808b-c12af49a2b20")
 		(property "Reference" "C15"
-			(at 195.834 115.062 0)
+			(at 198 117.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100nF"
-			(at 195.834 118.872 0)
+			(at 193 117.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -17016,25 +17248,23 @@
 		(dnp no)
 		(uuid "98704d03-d4cd-4979-93af-0ed07433001e")
 		(property "Reference" "R13"
-			(at 187.452 113.538 0)
+			(at 187.96 112.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "47R"
-			(at 188.976 113.538 0)
+			(at 187.96 116.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -17211,25 +17441,23 @@
 		(dnp no)
 		(uuid "9af52e65-64e1-4759-9672-0a0a15c66c7b")
 		(property "Reference" "C10"
-			(at 160.274 115.062 0)
+			(at 162.9 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "100nF"
-			(at 160.274 118.872 0)
+			(at 157.5 117.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -17686,25 +17914,23 @@
 		(dnp no)
 		(uuid "afeaf04c-81ac-47a0-85ad-e5ef0161d041")
 		(property "Reference" "Q3"
-			(at 129.54 173.355 0)
+			(at 121.8 172 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 129.54 175.26 0)
+			(at 119.6 180.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
@@ -17963,25 +18189,23 @@
 		(dnp no)
 		(uuid "b8b3e13a-9830-493a-832d-11de0084fca4")
 		(property "Reference" "R11"
-			(at 192.532 131.318 0)
+			(at 193.04 130.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "22kR"
-			(at 194.056 131.318 0)
+			(at 193.04 134 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -18797,25 +19021,23 @@
 		(dnp no)
 		(uuid "d5be0c21-7237-4f9e-a787-f11c3625bbca")
 		(property "Reference" "C16"
-			(at 221.742 126.746 0)
+			(at 223.52 125 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "2.2pF"
-			(at 225.552 126.746 0)
+			(at 223.52 129.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -19046,25 +19268,23 @@
 		(dnp no)
 		(uuid "dad9474e-28f6-4b3c-a3d8-24c7e7716766")
 		(property "Reference" "Q2"
-			(at 154.94 183.515 0)
+			(at 147.2 182.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 154.94 185.42 0)
+			(at 145 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
@@ -19630,25 +19850,23 @@
 		(dnp no)
 		(uuid "f1843e06-20d9-4476-898d-20540265075f")
 		(property "Reference" "L3"
-			(at 237.744 126.238 0)
+			(at 238.76 125 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "27nH"
-			(at 239.776 126.238 0)
+			(at 238.76 129.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
@@ -19915,7 +20133,7 @@
 		(dnp no)
 		(uuid "f84ac6d2-c80a-48bb-b0a7-8c5665325793")
 		(property "Reference" "JP1"
-			(at 175.26 145.288 0)
+			(at 175.26 145 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19925,7 +20143,7 @@
 			)
 		)
 		(property "Value" "PROG"
-			(at 175.26 149.86 0)
+			(at 175.26 149.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
