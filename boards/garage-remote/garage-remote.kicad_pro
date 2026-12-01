@@ -730,10 +730,10 @@
       "Net-(L1-Pad1)": [
         "Mains_Line"
       ],
-      "Net-(PS1-AC/L)": [
+      "Net-(PS1-AC{slash}L)": [
         "Mains_Line"
       ],
-      "Net-(PS1-AC/N)": [
+      "Net-(PS1-AC{slash}N)": [
         "Mains_Neutral"
       ],
       "Net-(R1-Pad2)": [
