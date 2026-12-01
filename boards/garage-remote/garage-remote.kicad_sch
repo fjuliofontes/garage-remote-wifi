@@ -1,7 +1,7 @@
 (kicad_sch
 	(version 20260306)
 	(generator "eeschema")
-	(generator_version "10.99")
+	(generator_version "10.0")
 	(uuid "0f7c84d1-5e04-4342-9730-6e5e755c1d4a")
 	(paper "A4")
 	(title_block
@@ -1692,171 +1692,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Crystal_Small_1"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Y"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Crystal_Small"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Two pin crystal, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "quartz ceramic resonator oscillator"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Crystal*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Crystal_Small_1_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -0.762) (xy -1.27 0.762)
-					)
-					(stroke
-						(width 0.381)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -0.762 -1.524)
-					(end 0.762 1.524)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -0.762) (xy 1.27 0.762)
-					)
-					(stroke
-						(width 0.381)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Crystal_Small_1_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.27)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "D_TVS_Small_1"
 			(pin_numbers
 				(hide yes)
@@ -2013,6 +1848,275 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Easyeda2kicad:ASR433.92E-T"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "X"
+				(at 0 -0.254 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ASR433.92E-T"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "easyeda2kicad:CRYSTAL-SMD_8P-L5.0-W5.0-P1.27-BR-SR433.92E-T"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C2650772.pdf"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "ABRACON"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "ASR433.92E-T"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C2650772"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Ceramic Resonators"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ASR433.92E-T_0_1"
+				(rectangle
+					(start -5.08 6.35)
+					(end 3.81 -6.35)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(name "N/C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ASR433.92E-T_1_1"
+				(pin unspecified line
+					(at -7.62 1.27 0)
+					(length 2.54)
+					(name "In/Out"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(hide yes)
+					(name "N/C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 6.35 3.81 180)
+					(length 2.54)
+					(name "Case"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(hide yes)
+					(name "N/C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 6.35 -1.27 180)
+					(length 2.54)
+					(name "Out/In"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(hide yes)
+					(name "N/C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 6.35 3.81 180)
+					(length 2.54)
+					(hide yes)
+					(name "Case"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3816,314 +3920,6 @@
 				)
 			)
 			(symbol "R_Small_US_4_1_1"
-				(polyline
-					(pts
-						(xy 0 1.524) (xy 1.016 1.143) (xy 0 0.762) (xy -1.016 0.381) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 1.016 -0.381) (xy 0 -0.762) (xy -1.016 -1.143) (xy 0 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 2.54 270)
-					(length 1.016)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 1.016)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "R_Small_US_5"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0.762 0.508 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "R_Small_US"
-				(at 0.762 -1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor, small US symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "r resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_Small_US_5_1_1"
-				(polyline
-					(pts
-						(xy 0 1.524) (xy 1.016 1.143) (xy 0 0.762) (xy -1.016 0.381) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 1.016 -0.381) (xy 0 -0.762) (xy -1.016 -1.143) (xy 0 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 2.54 270)
-					(length 1.016)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 1.016)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "R_Small_US_6"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0.762 0.508 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "R_Small_US"
-				(at 0.762 -1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor, small US symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "r resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_Small_US_6_1_1"
 				(polyline
 					(pts
 						(xy 0 1.524) (xy 1.016 1.143) (xy 0 0.762) (xy -1.016 0.381) (xy 0 0)
@@ -8600,238 +8396,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "garage-remote:MMBT3904"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "MMBT3904"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BFR92A_N.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "0.025A Ic, 15V Vce, 5GHz Wideband NPN Transistor, SOT-323"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=B 2=E 3=C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "NPN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "RF 5GHz NPN Transistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MMBT3904_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy 0.635 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 1.905) (xy 0.635 -1.905)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 0)
-					(radius 2.8194)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "MMBT3904_1_1"
-				(polyline
-					(pts
-						(xy 0.635 0.635) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -0.635) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "garage-remote:MMBTH10"
 			(pin_names
 				(offset 0)
@@ -9161,7 +8725,6 @@
 					)
 				)
 			)
-			(symbol "MountingHole_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "garage-remote:PWR_FLAG"
@@ -9277,7 +8840,6 @@
 					)
 				)
 			)
-			(symbol "PWR_FLAG_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "garage-remote:R_Small_US"
@@ -9432,171 +8994,6 @@
 					)
 				)
 			)
-			(embedded_fonts no)
-		)
-		(symbol "garage-remote:SW_Push"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 1.27 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "SW_Push"
-				(at 0 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Push button switch, generic, two pins"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_Push_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "SW_Push_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "garage-remote:SolderJumper_2_Open"
@@ -10303,8 +9700,8 @@
 		)
 	)
 	(rectangle
-		(start 24 160)
-		(end 76 176)
+		(start 65.91 160)
+		(end 102.616 181.102)
 		(stroke
 			(width 0.25)
 			(type dash)
@@ -10342,8 +9739,8 @@
 		(uuid "9e94328f-d5f9-48cc-822e-0357b7c91e92")
 	)
 	(rectangle
-		(start 78 160)
-		(end 176 198)
+		(start 105.94 160)
+		(end 175.26 198)
 		(stroke
 			(width 0.25)
 			(type dash)
@@ -10393,7 +9790,7 @@
 	)
 	(text "D5: the adapter can power the board for flashing (mains unplugged)"
 		(exclude_from_sim no)
-		(at 100 196.6 0)
+		(at 107.188 197.104 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10430,7 +9827,7 @@
 	)
 	(text "U3: HCS301 from the original remote, hand-soldered\nIO4/IO5/IO6 = buttons S0/S1/S2 (VIH = 0.4 x VDD = 2 V)\nJP1 open: ESP32 cannot drive PWM, stored key is safe"
 		(exclude_from_sim no)
-		(at 138 156.8 0)
+		(at 136.906 156.972 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10442,7 +9839,7 @@
 	)
 	(text "MOUNTING HOLES"
 		(exclude_from_sim no)
-		(at 26 164 0)
+		(at 67.91 164 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -10466,9 +9863,9 @@
 		)
 		(uuid "c2610366-98f1-496c-9976-d0c6c8099296")
 	)
-	(text "PROGRAMMING PORT  (TC2030, UART + auto-reset)"
+	(text "PROGRAMMING PORT  (TC2030)"
 		(exclude_from_sim no)
-		(at 112 164 0)
+		(at 107.95 163.322 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -10509,6 +9906,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1179c81a-b413-4ef9-bb52-b18feaf5e951")
+	)
+	(junction
+		(at 204.47 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f86748d-6cd4-4e2d-948d-2c6af271f326")
 	)
 	(junction
 		(at 160.02 114.3)
@@ -10655,12 +10058,6 @@
 		(uuid "a6e98d18-97d6-49d2-bc2d-4f3ca1515d71")
 	)
 	(junction
-		(at 71.12 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ab9530a1-d64f-421b-888e-d3a59e142e13")
-	)
-	(junction
 		(at 208.28 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10721,7 +10118,7 @@
 		(uuid "d2fb88da-a42f-45b8-aa1a-1d82fd3fe76a")
 	)
 	(junction
-		(at 91.44 167.64)
+		(at 119.38 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d5cb6c6b-a181-4df2-9cdd-18aacea45903")
@@ -10761,6 +10158,10 @@
 		(uuid "889d1305-371d-466b-bed8-141d4b1836b6")
 	)
 	(no_connect
+		(at 190.5 147.32)
+		(uuid "b3ae61a9-d3a3-47c8-8d54-bbd1ae1d3a4c")
+	)
+	(no_connect
 		(at 83.82 132.08)
 		(uuid "d5f8d018-bd32-4d94-bf35-627ae77db1d3")
 	)
@@ -10785,16 +10186,6 @@
 			(color 200 0 120 1)
 		)
 		(uuid "04468def-5ac5-4b77-ba80-4e339fb8ada3")
-	)
-	(wire
-		(pts
-			(xy 55.88 139.7) (xy 53.34 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0613a3ad-6b8f-4dac-8a41-aac78f82041b")
 	)
 	(wire
 		(pts
@@ -10990,17 +10381,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 139.7) (xy 66.04 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 120 120 0 1)
-		)
-		(uuid "1dbdc2d5-dd05-40cc-9a86-1c09e8c0d967")
-	)
-	(wire
-		(pts
 			(xy 246.38 127) (xy 251.46 127)
 		)
 		(stroke
@@ -11012,7 +10392,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 180.34) (xy 101.6 180.34)
+			(xy 127 180.34) (xy 129.54 180.34)
 		)
 		(stroke
 			(width 0)
@@ -11052,6 +10432,17 @@
 			(color 200 0 120 1)
 		)
 		(uuid "23a69876-fcda-45f2-a7df-1e1721ea984f")
+	)
+	(wire
+		(pts
+			(xy 198.12 134.62) (xy 190.5 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 90 60 210 1)
+		)
+		(uuid "249aa6ef-44fd-4cd9-8a4d-b2013c63a021")
 	)
 	(wire
 		(pts
@@ -11119,17 +10510,6 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 190.5) (xy 154.94 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 120 120 0 1)
-		)
-		(uuid "2ed0e0ab-66a4-4a72-a94e-20cd0f9159ac")
-	)
-	(wire
-		(pts
 			(xy 180.34 114.3) (xy 180.34 116.84)
 		)
 		(stroke
@@ -11138,6 +10518,16 @@
 			(color 230 120 0 1)
 		)
 		(uuid "3030902b-0930-483f-b3d5-29478cca60b6")
+	)
+	(wire
+		(pts
+			(xy 204.47 143.51) (xy 204.47 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30dbe9ea-346e-4ee8-9060-188c6e449adb")
 	)
 	(wire
 		(pts
@@ -11272,7 +10662,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 167.64) (xy 83.82 170.18)
+			(xy 111.76 167.64) (xy 111.76 170.18)
 		)
 		(stroke
 			(width 0)
@@ -11292,7 +10682,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 167.64) (xy 106.68 167.64)
+			(xy 129.54 167.64) (xy 134.62 167.64)
 		)
 		(stroke
 			(width 0)
@@ -11335,13 +10725,14 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 149.86) (xy 208.28 149.86)
+			(xy 190.5 134.62) (xy 190.5 140.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
+			(color 90 60 210 1)
 		)
-		(uuid "5624aae6-4c2c-49c7-8eec-e6c2f3235342")
+		(uuid "549fe4a5-9455-46d6-8027-31da14ed284f")
 	)
 	(wire
 		(pts
@@ -11386,17 +10777,6 @@
 			(color 230 120 0 1)
 		)
 		(uuid "5b41a1fd-8ffe-48d0-91cb-52dc69761542")
-	)
-	(wire
-		(pts
-			(xy 99.06 175.26) (xy 111.76 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 120 120 0 1)
-		)
-		(uuid "5bef5c8b-12e0-4680-a3fe-18ad5128bf1f")
 	)
 	(wire
 		(pts
@@ -11507,16 +10887,6 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 139.7) (xy 198.12 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "696cfb87-ee6a-416a-b01b-ad690f749c3c")
-	)
-	(wire
-		(pts
 			(xy 231.14 134.62) (xy 231.14 137.16)
 		)
 		(stroke
@@ -11556,16 +10926,6 @@
 			(color 200 0 120 1)
 		)
 		(uuid "772abbc0-471d-41f6-893c-3594c4b402e3")
-	)
-	(wire
-		(pts
-			(xy 116.84 175.26) (xy 119.38 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77cf7ea6-76d6-441a-bb1a-07cf97e05aa7")
 	)
 	(wire
 		(pts
@@ -11687,7 +11047,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 170.18) (xy 91.44 167.64)
+			(xy 119.38 170.18) (xy 119.38 167.64)
 		)
 		(stroke
 			(width 0)
@@ -11771,6 +11131,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 175.26) (xy 129.54 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9148d23f-a621-41f2-8180-ce856b2e24a9")
+	)
+	(wire
+		(pts
 			(xy 208.28 139.7) (xy 215.9 139.7)
 		)
 		(stroke
@@ -11779,17 +11149,6 @@
 			(color 90 60 210 1)
 		)
 		(uuid "9155e765-7b2b-4672-87ef-a4888a3806bf")
-	)
-	(wire
-		(pts
-			(xy 152.4 180.34) (xy 152.4 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 120 120 0 1)
-		)
-		(uuid "91634866-39a7-4583-be04-ca07e8fbfd84")
 	)
 	(wire
 		(pts
@@ -11804,7 +11163,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 167.64) (xy 83.82 167.64)
+			(xy 119.38 167.64) (xy 111.76 167.64)
 		)
 		(stroke
 			(width 0)
@@ -11825,14 +11184,13 @@
 	)
 	(wire
 		(pts
-			(xy 127 170.18) (xy 127 167.64)
+			(xy 204.47 138.43) (xy 204.47 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
-			(color 120 120 0 1)
 		)
-		(uuid "974ebb28-82cc-46cf-a2ad-db4b4b92c578")
+		(uuid "965e8312-a9f0-4cd4-8763-d7b7b2bc91cf")
 	)
 	(wire
 		(pts
@@ -11865,17 +11223,6 @@
 			(color 230 120 0 1)
 		)
 		(uuid "9ce3e68a-429f-4c00-9f3f-83093c80bcb8")
-	)
-	(wire
-		(pts
-			(xy 152.4 177.8) (xy 154.94 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 120 120 0 1)
-		)
-		(uuid "a113dd07-e480-4504-a757-600c5b63c0a6")
 	)
 	(wire
 		(pts
@@ -11941,17 +11288,6 @@
 			(color 230 120 0 1)
 		)
 		(uuid "a9438491-1ad6-43b4-96fa-8212d3016f6c")
-	)
-	(wire
-		(pts
-			(xy 99.06 185.42) (xy 137.16 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 120 120 0 1)
-		)
-		(uuid "aa1216ea-6a3e-4212-acb4-36066f81f3c7")
 	)
 	(wire
 		(pts
@@ -12052,17 +11388,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 167.64) (xy 129.54 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 120 120 0 1)
-		)
-		(uuid "b735dd76-1d5b-4b21-91e1-bcd8e8d474ad")
-	)
-	(wire
-		(pts
 			(xy 38.1 71.12) (xy 58.42 71.12)
 		)
 		(stroke
@@ -12105,13 +11430,13 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 139.7) (xy 53.34 142.24)
+			(xy 127 185.42) (xy 129.54 185.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "baa334b7-619e-4d33-8836-81931b8dc8b0")
+		(uuid "badd3b93-c02b-4bd1-a683-562147732de0")
 	)
 	(wire
 		(pts
@@ -12123,6 +11448,16 @@
 			(color 230 120 0 1)
 		)
 		(uuid "bb8fe077-106e-463a-aae9-e9d52bd1162a")
+	)
+	(wire
+		(pts
+			(xy 204.47 149.86) (xy 208.28 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc10348c-e3e6-410d-9c89-5524cc1fd044")
 	)
 	(wire
 		(pts
@@ -12221,16 +11556,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 185.42) (xy 144.78 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9af338a-c912-4358-9e03-837fe0ca976a")
-	)
-	(wire
-		(pts
 			(xy 175.26 132.08) (xy 185.42 132.08)
 		)
 		(stroke
@@ -12297,7 +11622,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 167.64) (xy 96.52 167.64)
+			(xy 119.38 167.64) (xy 124.46 167.64)
 		)
 		(stroke
 			(width 0)
@@ -12340,7 +11665,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 182.88) (xy 101.6 182.88)
+			(xy 127 182.88) (xy 129.54 182.88)
 		)
 		(stroke
 			(width 0)
@@ -12423,17 +11748,6 @@
 			(color 230 120 0 1)
 		)
 		(uuid "ecc48a0c-5e9e-4367-a84a-3c283fc0f0b7")
-	)
-	(wire
-		(pts
-			(xy 127 180.34) (xy 129.54 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 120 120 0 1)
-		)
-		(uuid "ecf4fa41-2eac-4426-9c83-57dcf2fe5c05")
 	)
 	(wire
 		(pts
@@ -12554,7 +11868,7 @@
 		(uuid "fd6503f9-8735-4d3d-8909-98321598d1be")
 	)
 	(label "TXD"
-		(at 101.6 182.88 0)
+		(at 129.54 182.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12562,16 +11876,6 @@
 			(justify left bottom)
 		)
 		(uuid "39b380d1-3d55-4518-bbcd-86bcde55298f")
-	)
-	(label "RTS"
-		(at 154.94 190.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "452d752e-06f9-44fd-b8a5-81efb750fc02")
 	)
 	(label "TXD"
 		(at 119.38 111.76 0)
@@ -12584,7 +11888,7 @@
 		(uuid "5ec8787a-c1f1-4c50-ae7a-a3ae32f51848")
 	)
 	(label "RXD"
-		(at 101.6 180.34 0)
+		(at 129.54 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12593,48 +11897,28 @@
 		)
 		(uuid "7c96c60d-1108-4871-9eed-626b25a334fe")
 	)
-	(label "BOOT"
-		(at 74.93 139.7 0)
+	(label "RTS"
+		(at 55.88 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "94b1cb5c-0947-4e7c-8625-896d184b8953")
+		(uuid "aacb0df0-06d5-4955-8e2f-2a035a861b07")
 	)
 	(label "DTR"
-		(at 129.54 180.34 0)
+		(at 76.2 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "a00a5505-a515-4915-911e-24e177861359")
-	)
-	(label "EN"
-		(at 154.94 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a44eeb73-182c-4d34-b26b-8e834fee054d")
-	)
-	(label "BOOT"
-		(at 129.54 167.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c0ba59ce-639f-4c58-bc00-188e24992852")
+		(uuid "c5710b21-7094-41c6-8c5e-abbbc3cbc55e")
 	)
 	(label "RTS"
-		(at 101.6 175.26 0)
+		(at 129.54 175.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12644,7 +11928,7 @@
 		(uuid "d1cb5ed5-4f10-4f45-ba1a-c4f0dbf8aa76")
 	)
 	(label "DTR"
-		(at 101.6 185.42 0)
+		(at 129.54 185.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12663,19 +11947,9 @@
 		)
 		(uuid "e3975b03-0a56-4517-9019-bdae2a50b8f9")
 	)
-	(label "EN"
-		(at 55.88 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e3d3a9f1-8432-4171-8fe5-e41b56f8aafe")
-	)
 	(symbol
 		(lib_id "garage-remote:D_Schottky_Small")
-		(at 99.06 167.64 180)
+		(at 127 167.64 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12685,7 +11959,7 @@
 		(dnp no)
 		(uuid "00475ab7-5d04-494b-b790-3463a507cf02")
 		(property "Reference" "D5"
-			(at 99.06 165.5 0)
+			(at 127 165.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12695,7 +11969,7 @@
 			)
 		)
 		(property "Value" "B5819W"
-			(at 99.06 169.9 0)
+			(at 127 169.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12705,7 +11979,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 99.06 167.64 90)
+			(at 127 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12716,7 +11990,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 167.64 90)
+			(at 127 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12727,7 +12001,7 @@
 			)
 		)
 		(property "Description" "Schottky diode, small symbol"
-			(at 99.06 167.64 0)
+			(at 127 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12738,7 +12012,7 @@
 			)
 		)
 		(property "MPN" "B5819W SL"
-			(at 99.06 167.64 0)
+			(at 127 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12749,7 +12023,7 @@
 			)
 		)
 		(property "Fab PN" "C8598"
-			(at 99.06 167.64 0)
+			(at 127 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -13283,108 +12557,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_Small_US_6")
-		(lib_id "garage-remote:R_Small_US")
-		(at 139.7 185.42 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1af17c72-fbf6-4230-8400-b02439d04055")
-		(property "Reference" "R16"
-			(at 139.7 183.5 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10kR"
-			(at 139.7 187.4 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 139.7 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 139.7 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1002T5E"
-			(at 139.7 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Fab PN" "C25804"
-			(at 139.7 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87a0a7a4-6f21-411c-8152-69bb4dd4d8c9")
-		)
-		(pin "2"
-			(uuid "7299c3c8-0fe9-44fb-8a12-1947430f67ea")
-		)
-		(instances
-			(project "garage-remote"
-				(path "/0f7c84d1-5e04-4342-9730-6e5e755c1d4a"
-					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "R_Small_US_1")
 		(lib_id "garage-remote:R_Small_US")
 		(at 121.92 134.62 90)
@@ -13499,7 +12671,7 @@
 		(dnp no)
 		(uuid "224ee04b-4ea1-40f9-9375-bb92b2d42a69")
 		(property "Reference" "C14"
-			(at 205.7 117.9 0)
+			(at 203.2 110.744 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13509,7 +12681,7 @@
 			)
 		)
 		(property "Value" "100pF"
-			(at 200.6 117.2 90)
+			(at 202.946 112.522 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13692,7 +12864,7 @@
 	(symbol
 		(lib_name "GND_6")
 		(lib_id "garage-remote:GND")
-		(at 83.82 175.26 0)
+		(at 111.76 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13702,7 +12874,7 @@
 		(dnp no)
 		(uuid "259e04a7-ea6e-4218-ae7a-2bdd06493f18")
 		(property "Reference" "#PWR18"
-			(at 83.82 181.61 0)
+			(at 111.76 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13713,7 +12885,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 83.82 179.07 0)
+			(at 111.76 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13723,7 +12895,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 175.26 0)
+			(at 111.76 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13734,7 +12906,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 175.26 0)
+			(at 111.76 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13745,7 +12917,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 83.82 175.26 0)
+			(at 111.76 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13874,108 +13046,6 @@
 			(project "garage-remote"
 				(path "/0f7c84d1-5e04-4342-9730-6e5e755c1d4a"
 					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "Crystal_Small_1")
-		(lib_id "garage-remote:Crystal_Small")
-		(at 198.12 137.16 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "280f03a6-4d7e-42a5-ad63-e15e54dad485")
-		(property "Reference" "Y1"
-			(at 195.2 137.2 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "433.92MHz"
-			(at 191.3 139.7 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:CRYSTAL-SMD_L2.0-W1.6"
-			(at 198.12 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Two pin crystal, small symbol"
-			(at 198.12 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SB2143392TT"
-			(at 198.12 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Fab PN" "C2847068"
-			(at 198.12 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2578fba9-401a-4ed8-9d28-fbb30a3324f5")
-		)
-		(pin "2"
-			(uuid "dfdf7478-8a37-4774-8e03-ee842be23cbe")
-		)
-		(instances
-			(project "garage-remote"
-				(path "/0f7c84d1-5e04-4342-9730-6e5e755c1d4a"
-					(reference "Y1")
 					(unit 1)
 				)
 			)
@@ -14340,7 +13410,7 @@
 	)
 	(symbol
 		(lib_id "garage-remote:MountingHole")
-		(at 30.48 175.26 0)
+		(at 72.39 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14350,7 +13420,7 @@
 		(dnp no)
 		(uuid "3a1fadc1-0fde-420f-8dab-9fff9b83daba")
 		(property "Reference" "H1"
-			(at 30.48 170.18 0)
+			(at 72.39 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14360,7 +13430,7 @@
 			)
 		)
 		(property "Value" "M2.5"
-			(at 30.48 172.085 0)
+			(at 72.39 172.085 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14370,7 +13440,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 30.48 175.26 0)
+			(at 72.39 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14381,7 +13451,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 175.26 0)
+			(at 72.39 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14392,7 +13462,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 30.48 175.26 0)
+			(at 72.39 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14830,7 +13900,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132291_Vertical"
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_901-143_Horizontal"
 			(at 256.54 127 0)
 			(hide yes)
 			(show_name no)
@@ -15098,7 +14168,7 @@
 	)
 	(symbol
 		(lib_id "garage-remote:MountingHole")
-		(at 43.18 175.26 0)
+		(at 85.09 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15108,7 +14178,7 @@
 		(dnp no)
 		(uuid "530ebd89-a01a-4816-a6bc-590e042dd911")
 		(property "Reference" "H2"
-			(at 43.18 170.18 0)
+			(at 85.09 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15118,7 +14188,7 @@
 			)
 		)
 		(property "Value" "M2.5"
-			(at 43.18 172.085 0)
+			(at 85.09 172.085 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15128,7 +14198,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 43.18 175.26 0)
+			(at 85.09 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15139,7 +14209,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 175.26 0)
+			(at 85.09 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15150,7 +14220,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 43.18 175.26 0)
+			(at 85.09 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15431,108 +14501,6 @@
 		)
 	)
 	(symbol
-		(lib_name "R_Small_US_5")
-		(lib_id "garage-remote:R_Small_US")
-		(at 114.3 175.26 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5dc82bae-50be-47ae-adad-84897273d46d")
-		(property "Reference" "R15"
-			(at 114.3 173.3 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10kR"
-			(at 114.3 177.2 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 114.3 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 114.3 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1002T5E"
-			(at 114.3 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Fab PN" "C25804"
-			(at 114.3 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c647ae0a-51c8-4440-9813-a9387169fe69")
-		)
-		(pin "1"
-			(uuid "b2a2b9da-6480-46c3-be63-d362bc764bbd")
-		)
-		(instances
-			(project "garage-remote"
-				(path "/0f7c84d1-5e04-4342-9730-6e5e755c1d4a"
-					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "garage-remote:R_Small_US")
 		(at 71.12 134.62 0)
 		(unit 1)
@@ -15748,7 +14716,7 @@
 	)
 	(symbol
 		(lib_id "garage-remote:TC2030")
-		(at 91.44 180.34 0)
+		(at 119.38 180.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15758,7 +14726,7 @@
 		(dnp no)
 		(uuid "6a02a685-3dfd-4958-b4ff-1ef8a72f35b3")
 		(property "Reference" "J2"
-			(at 88 171.4 0)
+			(at 115.94 171.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15768,7 +14736,7 @@
 			)
 		)
 		(property "Value" "TC2030"
-			(at 97.3 189.7 0)
+			(at 125.24 189.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15778,7 +14746,7 @@
 			)
 		)
 		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
-			(at 91.44 195.58 0)
+			(at 119.38 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15789,7 +14757,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-IDC-NL_Datasheet_8.pdf"
-			(at 91.44 198.12 0)
+			(at 119.38 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15800,7 +14768,7 @@
 			)
 		)
 		(property "Description" "Tag-Connect TC2030 6-pin pogo footprint, UART + RTS/DTR programming port"
-			(at 91.44 200.66 0)
+			(at 119.38 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16042,7 +15010,7 @@
 	(symbol
 		(lib_name "+3V3_1")
 		(lib_id "garage-remote:+3V3")
-		(at 106.68 167.64 0)
+		(at 134.62 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16052,7 +15020,7 @@
 		(dnp no)
 		(uuid "732d42cc-ff08-4c85-a0d6-e4b34f80de96")
 		(property "Reference" "#PWR17"
-			(at 106.68 171.45 0)
+			(at 134.62 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16063,7 +15031,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 106.68 164.084 0)
+			(at 134.62 164.084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16073,7 +15041,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 167.64 0)
+			(at 134.62 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16084,7 +15052,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 167.64 0)
+			(at 134.62 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16095,7 +15063,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 106.68 167.64 0)
+			(at 134.62 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16682,7 +15650,7 @@
 	(symbol
 		(lib_name "D_TVS_Small_1")
 		(lib_id "garage-remote:D_TVS_Small")
-		(at 83.82 172.72 270)
+		(at 111.76 172.72 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16692,7 +15660,7 @@
 		(dnp no)
 		(uuid "817eca7d-0d07-4127-9a9e-02d6af9ab1e1")
 		(property "Reference" "D4"
-			(at 80.9 170.4 90)
+			(at 108.84 170.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16702,7 +15670,7 @@
 			)
 		)
 		(property "Value" "ESD9L5.0"
-			(at 80.7 176.6 0)
+			(at 108.64 176.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16712,7 +15680,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-923"
-			(at 83.82 172.72 0)
+			(at 111.76 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16723,7 +15691,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 172.72 0)
+			(at 111.76 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16734,7 +15702,7 @@
 			)
 		)
 		(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
-			(at 83.82 172.72 0)
+			(at 111.76 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16745,7 +15713,7 @@
 			)
 		)
 		(property "MPN" "ESD9L5.0ST5G-ES"
-			(at 83.82 172.72 0)
+			(at 111.76 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16756,7 +15724,7 @@
 			)
 		)
 		(property "Fab PN" "C5199180"
-			(at 83.82 172.72 0)
+			(at 111.76 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17036,7 +16004,7 @@
 		(dnp no)
 		(uuid "8c75cdae-7cb9-402e-808b-c12af49a2b20")
 		(property "Reference" "C15"
-			(at 198 117.9 0)
+			(at 195.58 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17046,7 +16014,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 193 117.2 90)
+			(at 195.834 112.522 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17631,7 +16599,7 @@
 		(dnp no)
 		(uuid "9af52e65-64e1-4759-9672-0a0a15c66c7b")
 		(property "Reference" "C10"
-			(at 162.9 116.84 0)
+			(at 155.702 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17641,7 +16609,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 157.5 117.5 90)
+			(at 156.718 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17900,108 +16868,6 @@
 		)
 	)
 	(symbol
-		(lib_id "garage-remote:SW_Push")
-		(at 60.96 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a8b1f332-c2bc-4851-ba58-efa0d8aa313c")
-		(property "Reference" "SW1"
-			(at 62.23 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BOOT"
-			(at 60.96 141.224 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
-			(at 60.96 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 60.96 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TS-1187A-B-A-B"
-			(at 60.96 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Fab PN" "C318884"
-			(at 60.96 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea54ddae-b1eb-4868-a7cd-0c5eeab2ed8d")
-		)
-		(pin "2"
-			(uuid "767a0a5c-80e2-441f-b8c8-3e3f9d852948")
-		)
-		(instances
-			(project "garage-remote"
-				(path "/0f7c84d1-5e04-4342-9730-6e5e755c1d4a"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "garage-remote:R_Small_US")
 		(at 119.38 142.24 90)
 		(unit 1)
@@ -18103,138 +16969,9 @@
 		)
 	)
 	(symbol
-		(lib_id "garage-remote:MMBT3904")
-		(at 124.46 175.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "afeaf04c-81ac-47a0-85ad-e5ef0161d041")
-		(property "Reference" "Q3"
-			(at 121.8 172 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MMBT3904"
-			(at 119.6 180.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 129.54 177.165 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BFR92A_N.pdf"
-			(at 124.46 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.025A Ic, 15V Vce, 5GHz Wideband NPN Transistor, SOT-323"
-			(at 124.46 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "NPN"
-			(at 124.46 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 124.46 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MMBT3904"
-			(at 124.46 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Fab PN" "C20526"
-			(at 124.46 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "ab66b4f4-d22d-4ea5-a597-a9d9604020f0")
-		)
-		(pin "1"
-			(uuid "d4409f87-e0db-407e-b94f-cd7c6fa40b11")
-		)
-		(pin "2"
-			(uuid "c8e6565f-ef15-4962-a8d9-ad0acc74ff5a")
-		)
-		(instances
-			(project "garage-remote"
-				(path "/0f7c84d1-5e04-4342-9730-6e5e755c1d4a"
-					(reference "Q3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "GND_7")
 		(lib_id "garage-remote:GND")
-		(at 91.44 190.5 0)
+		(at 119.38 190.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18244,7 +16981,7 @@
 		(dnp no)
 		(uuid "b084f7b3-79de-4192-b7d4-fb02d0b0e08b")
 		(property "Reference" "#PWR19"
-			(at 91.44 196.85 0)
+			(at 119.38 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18255,7 +16992,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.44 194.31 0)
+			(at 119.38 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18265,7 +17002,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 190.5 0)
+			(at 119.38 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18276,7 +17013,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 190.5 0)
+			(at 119.38 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18287,7 +17024,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 190.5 0)
+			(at 119.38 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18399,7 +17136,7 @@
 		(dnp no)
 		(uuid "b8b3e13a-9830-493a-832d-11de0084fca4")
 		(property "Reference" "R11"
-			(at 193.04 130.2 90)
+			(at 193.04 127.762 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18409,7 +17146,7 @@
 			)
 		)
 		(property "Value" "22kR"
-			(at 193.04 134 90)
+			(at 193.04 129.794 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18489,18 +17226,18 @@
 		)
 	)
 	(symbol
-		(lib_id "garage-remote:MountingHole")
-		(at 68.58 175.26 0)
+		(lib_id "Easyeda2kicad:ASR433.92E-T")
+		(at 198.12 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c54f696b-deba-40cb-86ab-44b4ab187fc1")
-		(property "Reference" "H4"
-			(at 68.58 170.18 0)
+		(uuid "c5cd9948-60e8-4c31-ac07-371ca3c709f4")
+		(property "Reference" "X1"
+			(at 197.612 149.606 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18509,8 +17246,8 @@
 				)
 			)
 		)
-		(property "Value" "M2.5"
-			(at 68.58 172.085 0)
+		(property "Value" "ASR433.92E-T"
+			(at 197.866 151.638 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18519,8 +17256,8 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 68.58 175.26 0)
+		(property "Footprint" "easyeda2kicad:CRYSTAL-SMD_8P-L5.0-W5.0-P1.27-BR-SR433.92E-T"
+			(at 198.12 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18530,8 +17267,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 68.58 175.26 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2650772.pdf"
+			(at 198.12 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18541,8 +17278,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
-			(at 68.58 175.26 0)
+		(property "Description" ""
+			(at 198.12 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18551,11 +17288,68 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Manufacturer" "ABRACON"
+			(at 198.12 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ASR433.92E-T"
+			(at 198.12 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2650772"
+			(at 198.12 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "7bc9e1da-01ee-49bc-bafb-7059a977931c")
+		)
+		(pin "7"
+			(uuid "a08f9a6c-ff7c-4149-8099-69a8e19c6c33")
+		)
+		(pin "2"
+			(uuid "8277afc0-92d4-449a-ae77-bc257ff7b1e9")
+		)
+		(pin "1"
+			(uuid "befbe98b-b676-47e8-a567-1c156e5a8fcd")
+		)
+		(pin "5"
+			(uuid "51bd0314-d99e-413c-abc6-ea51bd686a48")
+		)
+		(pin "3"
+			(uuid "fc505271-fd8a-4e66-ac95-9f70b5f731d3")
+		)
+		(pin "4"
+			(uuid "74dd03e0-fd3e-452c-a1af-570985b95f3a")
+		)
+		(pin "6"
+			(uuid "17db99ca-1962-4c7a-aeb6-8f2b20af82eb")
 		)
 		(instances
 			(project "garage-remote"
 				(path "/0f7c84d1-5e04-4342-9730-6e5e755c1d4a"
-					(reference "H4")
+					(reference "X1")
 					(unit 1)
 				)
 			)
@@ -18976,7 +17770,7 @@
 	)
 	(symbol
 		(lib_id "garage-remote:MountingHole")
-		(at 55.88 175.26 0)
+		(at 97.79 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18986,7 +17780,7 @@
 		(dnp no)
 		(uuid "d073b5f3-6601-4c07-8db3-00b6d4af8f12")
 		(property "Reference" "H3"
-			(at 55.88 170.18 0)
+			(at 97.79 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18996,7 +17790,7 @@
 			)
 		)
 		(property "Value" "M2.5"
-			(at 55.88 172.085 0)
+			(at 97.79 172.085 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19006,7 +17800,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 55.88 175.26 0)
+			(at 97.79 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19017,7 +17811,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 175.26 0)
+			(at 97.79 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19028,7 +17822,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 55.88 175.26 0)
+			(at 97.79 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19394,61 +18188,6 @@
 				)
 			)
 		)
-		(property "Sim.Name" "kicad_builtin_varistor"
-			(at 58.42 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 58.42 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=A 2=B"
-			(at 58.42 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Params" "threshold=1k"
-			(at 58.42 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
-			(at 58.42 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "10D471K"
 			(at 58.42 60.96 0)
 			(hide yes)
@@ -19481,135 +18220,6 @@
 			(project "garage-remote"
 				(path "/0f7c84d1-5e04-4342-9730-6e5e755c1d4a"
 					(reference "RV1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "garage-remote:MMBT3904")
-		(at 149.86 185.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dad9474e-28f6-4b3c-a3d8-24c7e7716766")
-		(property "Reference" "Q2"
-			(at 147.2 182.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MMBT3904"
-			(at 145 190.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 154.94 187.325 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BFR92A_N.pdf"
-			(at 149.86 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.025A Ic, 15V Vce, 5GHz Wideband NPN Transistor, SOT-323"
-			(at 149.86 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "NPN"
-			(at 149.86 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=B 2=E 3=C"
-			(at 149.86 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MMBT3904"
-			(at 149.86 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Fab PN" "C20526"
-			(at 149.86 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "dcb1fb38-5240-4740-8bc5-125375c06cc5")
-		)
-		(pin "3"
-			(uuid "47a6e7e3-0e9e-4ed4-b427-aa22e9e4863b")
-		)
-		(pin "1"
-			(uuid "90cbffb4-82fb-466d-a9fd-a47a94476d11")
-		)
-		(instances
-			(project "garage-remote"
-				(path "/0f7c84d1-5e04-4342-9730-6e5e755c1d4a"
-					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -19889,83 +18499,6 @@
 			(project "garage-remote"
 				(path "/0f7c84d1-5e04-4342-9730-6e5e755c1d4a"
 					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "garage-remote:GND")
-		(at 53.34 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e5546a15-8f9b-4ef1-8120-7330fabafbba")
-		(property "Reference" "#PWR06"
-			(at 53.34 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 53.34 146.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.34 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7a2b93fe-532e-4fb8-b74c-1707358d2ead")
-		)
-		(instances
-			(project "garage-remote"
-				(path "/0f7c84d1-5e04-4342-9730-6e5e755c1d4a"
-					(reference "#PWR06")
 					(unit 1)
 				)
 			)
