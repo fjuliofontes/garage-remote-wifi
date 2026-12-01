@@ -10816,12 +10816,12 @@
 		(layer "F.Cu")
 		(uuid "d895c6f7-d83a-4ba4-b4dd-06b1d62c86fe")
 		(transform
-			(translate 75.63 88.81)
+			(translate 75.23 88.81)
 			(rotate -90)
 			(scale 1 1)
 		)
 		(property "Reference" "F1"
-			(at -0.01 2.605 0)
+			(at -0.01 2.205 0)
 			(layer "F.SilkS")
 			(uuid "693e7ef0-1279-4679-bcdb-eb1d33cde911")
 			(effects
@@ -10832,7 +10832,7 @@
 			)
 		)
 		(property "Value" "0.5A 250V"
-			(at 0 4 90)
+			(at 0 3.6 90)
 			(layer "F.Fab")
 			(uuid "5a46468f-57fe-44c9-a126-33cabc8877d2")
 			(effects
@@ -10843,7 +10843,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 -0.4 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6cc0c55e-88d0-4f04-ade5-5d089abe766e")
@@ -10855,7 +10855,7 @@
 			)
 		)
 		(property "Description" "Fuse"
-			(at 0 0 90)
+			(at 0 -0.4 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5f6a0608-8662-42df-bde4-a916ad062a75")
@@ -10870,7 +10870,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ff386b48-a99d-440a-a5ce-324e6ad6a86b")
+			(uuid "8fb915a9-acba-4c31-805b-216a5ff4cffb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10882,7 +10882,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "98e66182-c1ed-4b8e-8a56-e2cd11cb4e11")
+			(uuid "2b30450a-bbeb-49c3-897a-2317b1b75530")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10894,12 +10894,6 @@
 		(path "/7ca69785-08ce-445d-b3c3-7017b0445d83")
 		(sheetname "/")
 		(sheetfile "garage-remote.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14731,6 +14725,14 @@
 		(uuid "3a4a0cf2-fd15-4035-b1e2-4aeea3953d28")
 	)
 	(segment
+		(start 75.63 91.31)
+		(end 75.23 91.31)
+		(width 1)
+		(layer "F.Cu")
+		(net "Net-(C1-Pad1)")
+		(uuid "510d0751-6264-4636-82ba-8054f8a4d91c")
+	)
+	(segment
 		(start 73.9225 101.22)
 		(end 76.9 101.22)
 		(width 1)
@@ -16385,6 +16387,14 @@
 		(layer "F.Cu")
 		(net "Net-(J1-Pin_2)")
 		(uuid "e0ad6ead-28e9-4c09-a851-16243f371cc5")
+	)
+	(segment
+		(start 75.63 86.31)
+		(end 75.23 86.31)
+		(width 1)
+		(layer "F.Cu")
+		(net "Net-(J1-Pin_2)")
+		(uuid "fde0b507-d118-47eb-aabe-d915d82bb00c")
 	)
 	(segment
 		(start 82.4 104.5)
