@@ -10302,59 +10302,18 @@
 			(embedded_fonts no)
 		)
 	)
-	(no_connect
-		(at 114.3 124.46)
-		(uuid "77e9ec20-03e6-4f75-90ac-a7d8a455a890")
-	)
 	(rectangle
-		(start 24 36)
-		(end 228 78)
+		(start 24 160)
+		(end 76 176)
 		(stroke
 			(width 0.25)
 			(type dash)
-			(color 200 0 120 1)
+			(color 110 110 110 1)
 		)
 		(fill
 			(type none)
 		)
-		(uuid "9e94328f-d5f9-48cc-822e-0357b7c91e92")
-	)
-	(text "MAINS INPUT AND SUPPLY  (230 VAC -> 5 V -> 3.3 V)"
-		(exclude_from_sim no)
-		(at 26 41 0)
-		(effects
-			(font
-				(size 2 2)
-				(bold yes)
-				(color 200 0 120 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "932c65f0-5b93-4fc4-856a-67e3f162d2f1")
-	)
-	(text "DANGER: 230 VAC on everything left of PS1. PS1 is the isolation barrier."
-		(exclude_from_sim no)
-		(at 26 76.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 200 0 120 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "922fff2e-4144-490f-ba61-3c79e3c042a2")
-	)
-	(text "+5V / +3V3 side is isolated (3 kV)."
-		(exclude_from_sim no)
-		(at 150 76.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 90 90 90 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "6c75fcaf-72d1-4ba9-95d7-d11b0923f3e0")
+		(uuid "0183ae09-47fd-4bfb-91ec-16854d0c2a69")
 	)
 	(rectangle
 		(start 46 84)
@@ -10369,106 +10328,18 @@
 		)
 		(uuid "6dc876bc-9c9c-4617-9d24-ffea6d9f1bf0")
 	)
-	(text "ESP32-C3 WiFi MODULE"
-		(exclude_from_sim no)
-		(at 48 89 0)
-		(effects
-			(font
-				(size 2 2)
-				(bold yes)
-				(color 0 100 160 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "c2610366-98f1-496c-9976-d0c6c8099296")
-	)
-	(text "Straps: IO2, IO8 high; IO9 high = run, low at reset = download"
-		(exclude_from_sim no)
-		(at 48 156.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 90 90 90 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "def803b2-32e0-4d8a-a1c3-ed91afd05a73")
-	)
 	(rectangle
-		(start 136 100)
-		(end 268 158)
+		(start 24 36)
+		(end 228 78)
 		(stroke
 			(width 0.25)
 			(type dash)
-			(color 110 60 200 1)
+			(color 200 0 120 1)
 		)
 		(fill
 			(type none)
 		)
-		(uuid "d9801ce9-6966-46f0-9dad-6470cfa69822")
-	)
-	(text "HCS301 KEELOQ ENCODER + 433.92 MHz TRANSMITTER"
-		(exclude_from_sim no)
-		(at 138 105 0)
-		(effects
-			(font
-				(size 2 2)
-				(bold yes)
-				(color 110 60 200 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "dc808580-cdc3-4407-8b62-2f0e9c86ffc1")
-	)
-	(text "U3: HCS301 from the original remote, hand-soldered\nIO4/IO5/IO6 = buttons S0/S1/S2 (VIH = 0.4 x VDD = 2 V)\nJP1 open: ESP32 cannot drive PWM, stored key is safe"
-		(exclude_from_sim no)
-		(at 138 156.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 90 90 90 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "9e3cf303-240b-43d9-a3c5-77d91d66c758")
-	)
-	(text "RF values are starting points:\ntune L2 / C13 to 433.92 MHz,\ncheck power and harmonics at J3."
-		(exclude_from_sim no)
-		(at 224 148.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 90 90 90 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "6975034d-d852-4d3b-8bda-2f0a851f0e5a")
-	)
-	(rectangle
-		(start 24 160)
-		(end 76 176)
-		(stroke
-			(width 0.25)
-			(type dash)
-			(color 110 110 110 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "0183ae09-47fd-4bfb-91ec-16854d0c2a69")
-	)
-	(text "MOUNTING HOLES"
-		(exclude_from_sim no)
-		(at 26 164 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(bold yes)
-				(color 110 110 110 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "a1800ea4-4200-4020-92e0-0cea27906ca5")
+		(uuid "9e94328f-d5f9-48cc-822e-0357b7c91e92")
 	)
 	(rectangle
 		(start 78 160)
@@ -10483,6 +10354,118 @@
 		)
 		(uuid "d5130c66-afd1-4b32-a64e-74147c1147ce")
 	)
+	(rectangle
+		(start 136 100)
+		(end 268 158)
+		(stroke
+			(width 0.25)
+			(type dash)
+			(color 110 60 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d9801ce9-6966-46f0-9dad-6470cfa69822")
+	)
+	(text "RF values are starting points:\ntune L2 / C13 to 433.92 MHz,\ncheck power and harmonics at J3."
+		(exclude_from_sim no)
+		(at 224 148.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "6975034d-d852-4d3b-8bda-2f0a851f0e5a")
+	)
+	(text "+5V / +3V3 side is isolated (3 kV)."
+		(exclude_from_sim no)
+		(at 150 76.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c75fcaf-72d1-4ba9-95d7-d11b0923f3e0")
+	)
+	(text "D5: the adapter can power the board for flashing (mains unplugged)"
+		(exclude_from_sim no)
+		(at 100 196.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "83548a7e-f943-4a56-984d-85e1ca1a123a")
+	)
+	(text "DANGER: 230 VAC on everything left of PS1. PS1 is the isolation barrier."
+		(exclude_from_sim no)
+		(at 26 76.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 0 120 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "922fff2e-4144-490f-ba61-3c79e3c042a2")
+	)
+	(text "MAINS INPUT AND SUPPLY  (230 VAC -> 5 V -> 3.3 V)"
+		(exclude_from_sim no)
+		(at 26 41 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 200 0 120 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "932c65f0-5b93-4fc4-856a-67e3f162d2f1")
+	)
+	(text "U3: HCS301 from the original remote, hand-soldered\nIO4/IO5/IO6 = buttons S0/S1/S2 (VIH = 0.4 x VDD = 2 V)\nJP1 open: ESP32 cannot drive PWM, stored key is safe"
+		(exclude_from_sim no)
+		(at 138 156.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 90 90 90 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9e3cf303-240b-43d9-a3c5-77d91d66c758")
+	)
+	(text "MOUNTING HOLES"
+		(exclude_from_sim no)
+		(at 26 164 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+				(color 110 110 110 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1800ea4-4200-4020-92e0-0cea27906ca5")
+	)
+	(text "ESP32-C3 WiFi MODULE"
+		(exclude_from_sim no)
+		(at 48 89 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 0 100 160 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c2610366-98f1-496c-9976-d0c6c8099296")
+	)
 	(text "PROGRAMMING PORT  (TC2030, UART + auto-reset)"
 		(exclude_from_sim no)
 		(at 112 164 0)
@@ -10496,9 +10479,22 @@
 		)
 		(uuid "db032e49-b6de-4610-b12a-ae33df8a961c")
 	)
-	(text "D5: the adapter can power the board for flashing (mains unplugged)"
+	(text "HCS301 KEELOQ ENCODER + 433.92 MHz TRANSMITTER"
 		(exclude_from_sim no)
-		(at 100 196.6 0)
+		(at 138 105 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 110 60 200 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc808580-cdc3-4407-8b62-2f0e9c86ffc1")
+	)
+	(text "Straps: IO2, IO8 high; IO9 high = run, low at reset = download"
+		(exclude_from_sim no)
+		(at 48 156.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10506,7 +10502,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "83548a7e-f943-4a56-984d-85e1ca1a123a")
+		(uuid "def803b2-32e0-4d8a-a1c3-ed91afd05a73")
 	)
 	(junction
 		(at 58.42 71.12)
@@ -10751,6 +10747,10 @@
 	(no_connect
 		(at 83.82 127)
 		(uuid "24f79f8d-58dd-43fa-aa00-8fb307e5659c")
+	)
+	(no_connect
+		(at 114.3 124.46)
+		(uuid "77e9ec20-03e6-4f75-90ac-a7d8a455a890")
 	)
 	(no_connect
 		(at 83.82 129.54)
@@ -12742,12 +12742,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C8598"
 			(at 99.06 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "aadf639a-739f-4e37-a635-466f3d8c5007")
@@ -13342,12 +13352,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C25804"
 			(at 139.7 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "87a0a7a4-6f21-411c-8152-69bb4dd4d8c9")
@@ -13434,12 +13454,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C23162"
 			(at 121.92 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "6a44b8ca-8177-4b4f-90b2-7f320962c292")
@@ -13526,12 +13556,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C14858"
 			(at 203.2 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "ba4206db-5259-4cec-8955-87a563e42b4b")
@@ -13871,7 +13911,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "easyeda2kicad:CRYSTAL-SMD_L2.0-W1.6"
 			(at 198.12 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -13909,12 +13949,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C2847068"
 			(at 198.12 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "2578fba9-401a-4ed8-9d28-fbb30a3324f5")
@@ -14102,12 +14152,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C1674"
 			(at 246.38 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "b5721c0b-a3dc-4234-9d89-b9853d4c0487")
@@ -14421,12 +14481,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C1674"
 			(at 231.14 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a95f7ba7-f2e7-4152-9f72-cb08e1a0b25f")
@@ -14513,12 +14583,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C22775"
 			(at 208.28 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "eb5ce3a9-a184-40f7-a86e-b4c3fb8a4500")
@@ -14566,7 +14646,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "easyeda2kicad:FILTER-TH_4P-L17.0-W12.0-P7.00-D0.6-S8.00"
 			(at 106.68 59.944 0)
 			(hide yes)
 			(show_name no)
@@ -14788,12 +14868,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C3172376"
 			(at 256.54 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "54213ae2-14b4-499c-9329-25ace53ae6c3")
@@ -14956,12 +15046,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C12216"
 			(at 165.1 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "3"
 			(uuid "6e1ab158-021b-44a6-87fa-1c23e15b9d86")
@@ -15180,7 +15280,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-0.75sqmm_1x02_P7mm_D1.25mm_OD3.5mm"
 			(at 30.48 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -15298,12 +15398,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C1651"
 			(at 215.9 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ed5ddbd2-4712-4141-a6ce-8fe5a93dd9fe")
@@ -15390,12 +15500,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C25804"
 			(at 114.3 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "c647ae0a-51c8-4440-9813-a9387169fe69")
@@ -15594,12 +15714,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C2286"
 			(at 180.34 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6074fd96-8c52-4c1c-9352-5f50274d6e56")
@@ -16056,12 +16186,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C90208"
 			(at 208.28 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "64ba97cc-e710-4f1c-a855-1a26558ab359")
@@ -16227,12 +16367,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C1679"
 			(at 215.9 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "da31982c-eef5-4260-89ed-30114c7e04a1")
@@ -16358,7 +16508,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "easyeda2kicad:FUSE-SMD_L6.1-W2.5"
 			(at 45.72 52.578 90)
 			(hide yes)
 			(show_name no)
@@ -16599,12 +16749,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C5199180"
 			(at 83.82 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "59efd5fe-338e-4f37-81e3-d32fb5cdbe66")
@@ -16828,12 +16988,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C22458951"
 			(at 205.74 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d3658633-027a-4383-b0be-cd36b66b2676")
@@ -16923,12 +17093,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C14663"
 			(at 195.58 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "2fe1e729-2119-4721-b649-80cf72498f24")
@@ -17305,12 +17485,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C23182"
 			(at 187.96 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "1597acf5-a67b-4e53-9f41-566fda2e05aa")
@@ -17498,12 +17688,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C14663"
 			(at 160.02 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "e704aefb-e601-4fac-b476-bdd1d4c0477c")
@@ -17996,12 +18196,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C20526"
 			(at 124.46 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "3"
 			(uuid "ab66b4f4-d22d-4ea5-a597-a9d9604020f0")
@@ -18246,12 +18456,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C31850"
 			(at 193.04 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f63b5e9e-25ab-431e-8555-7b167937e66a")
@@ -19078,12 +19298,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C1651"
 			(at 223.52 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "78bf2775-560e-40e5-a064-c19e77b87209")
@@ -19350,12 +19580,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C20526"
 			(at 149.86 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "dcb1fb38-5240-4740-8bc5-125375c06cc5")
@@ -19907,12 +20147,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Fab PN" "C90208"
 			(at 238.76 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "2245fb70-27bd-4571-98e8-da3f9cb10488")
